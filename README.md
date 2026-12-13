@@ -93,6 +93,7 @@ yoga300-fydeos-revival/
 ├── README.md          # Project and service documentation
 ├── YogaService.py     # Working v0.7 Python daemon
 ├── yogaservice.conf   # Upstart job for automatic startup
+├── LICENSE            # MIT License
 └── .gitignore         # Excludes logs, caches and local files
 ```
 
